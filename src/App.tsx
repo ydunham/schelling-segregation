@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import ControlsPanel from './components/ControlsPanel';
 import GridCanvas from './components/GridCanvas';
 import MetricsChart from './components/MetricsChart';
+import ModelExplanation from './components/ModelExplanation';
 import StatusBar from './components/StatusBar';
 import {
   clampMaxSteps,
@@ -311,6 +312,7 @@ export default function App(): JSX.Element {
                 stoppedReason={simState?.stoppedReason ?? 'none'}
                 maxSteps={runParams?.maxSteps ?? maxSteps}
               />
+              <ModelExplanation />
             </div>
           </div>
         </main>

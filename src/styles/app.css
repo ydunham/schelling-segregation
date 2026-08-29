@@ -347,6 +347,81 @@ body {
   border: 1px solid #d6dce5;
 }
 
+.model-explanation {
+  padding: 0;
+  overflow: hidden;
+}
+
+.model-explanation summary {
+  padding: 0.9rem 1rem;
+  color: var(--accent-dark);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.model-explanation summary::marker {
+  color: var(--accent);
+}
+
+.model-explanation[open] summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.model-explanation-content {
+  padding: 0.9rem 1rem 1rem;
+  color: #44515d;
+  font-size: 0.82rem;
+}
+
+.model-explanation-content > :first-child {
+  margin-top: 0;
+}
+
+.model-explanation-content > :last-child {
+  margin-bottom: 0;
+}
+
+.model-explanation-content ol {
+  margin: 0.8rem 0;
+  padding-left: 1.25rem;
+}
+
+.model-explanation-content li + li {
+  margin-top: 0.55rem;
+}
+
+.model-explanation-content h3 {
+  margin: 1rem 0 0.45rem;
+  color: var(--ink);
+  font-size: 0.82rem;
+}
+
+.model-explanation-content dl {
+  margin: 0;
+}
+
+.model-explanation-content dl div + div {
+  margin-top: 0.45rem;
+}
+
+.model-explanation-content dt {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.model-explanation-content dd {
+  margin: 0.08rem 0 0;
+}
+
+.explanation-takeaway {
+  margin-top: 1rem;
+  padding: 0.7rem;
+  border-left: 3px solid var(--accent);
+  background: #f1f5f2;
+  color: #2f4c40;
+}
+
 .model-sources {
   display: grid;
   grid-template-columns: minmax(220px, 0.75fr) minmax(300px, 1.25fr);
